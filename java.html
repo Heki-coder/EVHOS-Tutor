@@ -1,23 +1,33 @@
-<!DOCTYPE html>
-<html lang="en">
+﻿<!DOCTYPE html>
+<html lang="de">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Java - EVHOS Tutor</title>
+    <meta name="theme-color" content="#080d18">
+    <meta name="description" content="Java-Grundlagen und objektorientierte Programmierung mit EVHOS Tutor lernen.">
+    <title>Java lernen - EVHOS Tutor</title>
     <link rel="stylesheet" href="style.css">
-
 </head>
 <body>
-    <nav>
-        <a class="a-nav" href="index.html">Startseite</a>
-        <a target="_blank" class="a-nav" href="https://heki-coder.github.io/EVHOS.io/">Hompage</a>
-        <a target="_blank" class="a-nav" href="https://whatsapp.com/channel/0029Vb9RjFVBKfhzJK1N2X1J">WhatsApp Kanal</a>
+    <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="index.html">Startseite</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://heki-coder.github.io/EVHOS.io/">Homepage</a>
+        <a target="_blank" rel="noopener noreferrer" href="https://whatsapp.com/channel/0029Vb9RjFVBKfhzJK1N2X1J">WhatsApp-Kanal</a>
     </nav>
-    <br>
-    <h1>Java</h1>
-    <p>Als Tipp: Nicht erst Java installieren, sondern sich Java erst einmal anschauen. Ich würde dafür einen <a href="https://onecompiler.com/java" target="_blank">OneCompiler</a> nutzen</p>
-    <h2>Grundlagen</h2>
-    <iframe src="PDFs/Java_einstieg.pdf" frameborder="0" width="100%" height="800"></iframe>
+    <main>
+        <section class="hero">
+            <p class="eyebrow">Dein Lernbereich</p>
+            <h1>Java</h1>
+            <p>Zum Ausprobieren musst du Java nicht erst installieren. Starte direkt im Browser mit <a href="https://onecompiler.com/java" target="_blank" rel="noopener noreferrer">OneCompiler</a>.</p>
 
+            <h2>Grundlagen</h2>
+            <iframe class="pdf-frame" src="PDFs/Java_einstieg.pdf" title="Java-Einstieg als PDF"></iframe>
+            <p class="pdf-fallback"><a href="PDFs/Java_einstieg.pdf" target="_blank" rel="noopener noreferrer">Java-Einstieg als PDF öffnen</a></p>
+
+            <h2>Objektorientierte Programmierung</h2>
+            <iframe class="pdf-frame" src="PDFs/Java_OOP_universelle_Praesentation.pdf" title="Präsentation zur objektorientierten Programmierung in Java"></iframe>
+            <p class="pdf-fallback"><a href="PDFs/Java_OOP_universelle_Praesentation.pdf" target="_blank" rel="noopener noreferrer">OOP-Präsentation als PDF öffnen</a></p>
+        </section>
+    </main>
 </body>
 </html>
